@@ -1,0 +1,53 @@
+{
+  "name": "photo-merge",
+  "version": "1.0.1",
+  "description": "Merge, normalize and deduplicate photos and videos from multiple sources into a single organized folder",
+  "type": "module",
+  "bin": {
+    "photo-merge": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts"
+  },
+  "keywords": [
+    "photos",
+    "videos",
+    "merge",
+    "organize",
+    "exif",
+    "heic",
+    "iphone",
+    "android",
+    "travel"
+  ],
+  "author": "alazaroc",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alazaroc/photo-merge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alazaroc/photo-merge/issues"
+  },
+  "homepage": "https://github.com/alazaroc/photo-merge#readme",
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0",
+    "commander": "^12.1.0",
+    "ora": "^8.1.0",
+    "p-limit": "^6.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
