@@ -1,6 +1,15 @@
+<div align="center">
+
 # photo-merge
 
-Merge, normalize and deduplicate photos & videos from multiple people into a single organized folder.
+**One trip, five phones, one clean folder.** Merge, normalize and deduplicate everyone's photos & videos into a single organized library — same format, sorted by date, no duplicates, and clear who took what.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Node](https://img.shields.io/badge/node-%E2%89%A518-brightgreen)
+![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+</div>
 
 Built for trips where each person took photos on their own phone (iPhone, Android, whatever) and you want to combine everyone's photos and videos afterwards: same format, sorted by date, no duplicates, and it's clear who took what.
 
