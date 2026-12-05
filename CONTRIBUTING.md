@@ -18,7 +18,7 @@ are welcome — bug reports, fixes, docs, and ideas.
 ```bash
 npm install
 # install external tools: ffmpeg, exiftool, imagemagick (see README)
-node bin/photo-merge.js --help
+npm run dev -- --help
 ```
 
 ## Style

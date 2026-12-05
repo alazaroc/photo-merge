@@ -5,7 +5,8 @@
 **One trip, five phones, one clean folder.** Merge, normalize and deduplicate everyone's photos & videos into a single organized library — same format, sorted by date, no duplicates, and clear who took what.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![Node](https://img.shields.io/badge/node-%E2%89%A518-brightgreen)
+[![CI](https://github.com/alazaroc/photo-merge/actions/workflows/ci.yml/badge.svg)](https://github.com/alazaroc/photo-merge/actions/workflows/ci.yml)
+![Node](https://img.shields.io/badge/node-%E2%89%A526-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -39,7 +40,7 @@ sudo apt install ffmpeg libimage-exiftool-perl imagemagick
 choco install ffmpeg exiftool imagemagick
 ```
 
-Also needed: Node.js >= 18.
+Also needed: Node.js >= 26.
 
 Runs on macOS, Linux and Windows. Capture dates are read via ExifTool with filesystem timestamp as a fallback — no OS-specific tools required.
 
@@ -298,6 +299,14 @@ Build:
 ```bash
 npm run build
 ```
+
+## Documentation
+
+| Document | Content |
+| --- | --- |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute and run the CLI locally |
+| [SECURITY.md](SECURITY.md) | How to report a vulnerability |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community guidelines |
 
 ## License
 
